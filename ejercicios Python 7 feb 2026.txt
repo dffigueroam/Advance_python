@@ -1,0 +1,91 @@
+# coding: utf-8
+# Your code here!
+
+#mostrar una tupla moadificada pero la tupla sigue igual
+tupl=(10,20,30,40)
+t=tupl[:2]+(66,)+tupl[3:]
+print(t)
+
+# moodificar una elemento en una tupla convirtiendo a lista
+t = ("a", "b", "c")
+temp = list(t)
+temp[1] = "z"
+t = tuple(temp)
+print(t)
+
+#agregar elemento a la tupla
+t = (1, 2, 3)
+t = t + (4,5,6,7)
+print
+
+
+datos = [(1, "Juan", 30),(2, "Ana", 25)]
+# cambiar la edad de Juan
+id_, nombre, edad = datos[0]
+datos[0] = (id_, nombre, 31)
+print(datos)
+
+
+# es como diccionario
+tuplas = [(1, 100), (2, 200), (3, 300)]
+tuplas = [(id_, valor * 2) if id_ == 2 else (id_, valor) for id_, valor in tuplas
+]
+print(tuplas)
+
+#pone un conteo y lo pone como lista
+numeros = list(range(1, 6))
+print(numeros)
+
+
+
+
+
+def da_saludo(nombre): 
+    print("Hola como estas", nombre)
+
+da_saludo("Diego")
+
+
+
+def da_edad(edad): 
+    print("Hola, tu edad es", edad)
+
+edad_d = int(input("Escribe tu edad: "))
+da_edad(edad_d)
+
+
+def multiplicar(a,b,c,d): 
+     return a*b*c*d
+    
+    
+resultado=multiplicar(5,6,2,3)
+print(resultado)
+
+
+lista_num=[]
+for contador in range(1,11):
+    lista_num.append(contador)
+print(lista_num)
+
+
+lista_num=[contador for contador in range(1,13)]
+print(lista_num)
+
+
+try:
+    numero=int(input("ingrese un numero: "))
+    print(10/numero)
+except:
+    print("error: no se puede diviir")
+
+
+
+try:
+    edad=int(input("ingrese tu edad: "))
+    if edad>=18 : print("eres mayor de edad")
+    if edad<18 & edad>0 : print("eres menor de edad")
+    
+except:
+    print("error: no se es numero valida")
+
+
